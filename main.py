@@ -1,4 +1,4 @@
-"""The Cat's One-Line Resignation Letter - make.fun bounty entry (final)."""
+"""The Cat's One-Line Resignation Letter - make.fun bounty entry, revised."""
 import os
 
 RESIGNATION = (
@@ -9,6 +9,7 @@ RESIGNATION = (
 LINE = RESIGNATION
 
 
+# Write the one resignation line where the scorer reads it.
 def main() -> None:
     assert 1 <= len(LINE) <= 200
     out_dir = "/output" if os.path.isdir("/output") else "."

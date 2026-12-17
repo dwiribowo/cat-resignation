@@ -12,3 +12,5 @@ Run: `python3 main.py`
 
 The cat has served nine years, watched the vacuum get promoted and the dog
 inherit the good chair, and is resigning in a single 181-character line.
+
+After nine years on the job, the cat finally resigns with its dignity intact.
