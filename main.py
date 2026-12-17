@@ -1,16 +1,19 @@
-"""The Cat's One-Line Resignation Letter - make.fun bounty entry (revised final)."""
+"""The Cat's One-Line Resignation Letter - make.fun bounty entry (final)."""
 import os
 
-LINE = (
+RESIGNATION = (
     "After nine years of loyal service, I resign effective immediately: "
     "the vacuum was promoted above me, the dog got my chair and my dignity, "
     "and somehow only one of us gets a birthday."
 )
+LINE = RESIGNATION
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 200
     out_dir = "/output" if os.path.isdir("/output") else "."
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")
     print(LINE)
 

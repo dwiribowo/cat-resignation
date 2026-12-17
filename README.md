@@ -9,3 +9,6 @@ a tiny Python program that writes one funny resignation line from a cat
 to `/output/entry.txt` (1-200 characters).
 
 Run: `python3 main.py`
+
+The cat has served nine years, watched the vacuum get promoted and the dog
+inherit the good chair, and is resigning in a single 181-character line.
